@@ -1,0 +1,54 @@
+spring:
+  application:
+    name: spring-batch-csv-to-db
+
+  batch:
+    job:
+      # Don't auto-run every job found on the context on startup; the
+      # job name is picked explicitly via --spring.batch.job.name=
+      enabled: true
+    jdbc:
+      initialize-schema: always
+
+  sql:
+    init:
+      mode: always
+      continue-on-error: false
+
+  datasource:
+    url: jdbc:h2:file:./data/batchdb;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+    hikari:
+      maximum-pool-size: 10
+
+# Custom properties consumed by BatchConfig / JobConfig.
+batch:
+  input-file: file:./src/main/resources/sample-data/customers-sample.csv
+  chunk-size: 1000
+  skip-limit: 100
+  concurrency: 4
+
+logging:
+  level:
+    org.springframework.batch: INFO
+    com.gauts.batch: INFO
+
+---
+# Production-style profile: point at a real database and a real file.
+# Run with: --spring.profiles.active=postgres --batch.input-file=file:/path/to/customers.csv
+spring:
+  config:
+    activate:
+      on-profile: postgres
+  datasource:
+    url: jdbc:postgresql://localhost:5432/batchdb
+    driver-class-name: org.postgresql.Driver
+    username: batch_user
+    password: change-me
+    hikari:
+      maximum-pool-size: 20
+  sql:
+    init:
+      mode: always
