@@ -1,0 +1,7 @@
+customer_id,first_name,last_name,email,gender,date_of_birth,phone_number,address_line,city,state,zip_code,country,company,job_title,salary
+TESTERR-001,Oliver,Miller,oliver.miller@example.com,Male,1983-03-08,555-010-1006,77 Elm St,Boston,MA,02108,USA,Stark Industries,Engineering Manager,145000.00
+TESTERR-002,Sophia,Moore,sophia.moore@example.com,Female,NOT-A-DATE,555-010-1007,3 Walnut Dr,Miami,FL,33101,USA,Wayne Enterprises,Business Analyst,72000.00
+TESTERR-003,Elijah,Taylor,elijah.taylor@example.com,Male,1991-06-05,555-010-1008,220 Chestnut Ave,Phoenix,AZ,85001,USA,Initech,Backend Developer,NOT-A-NUMBER
+TESTERR-004,Charlotte,Anderson,not-an-email,Female,1987-02-27,555-010-1009,55 Aspen Ct,Portland,OR,97201,USA,Globex Inc,UX Designer,89000.00
+TESTERR-005,,Thomas,william.thomas@example.com,Male,1994-10-11,555-010-1010,66 Willow Way,Atlanta,GA,30301,USA,Acme Corp,Site Reliability Engineer,107000.00
+TESTERR-006,James,Clark,james.clark@example.com,Male,1993-05-19,555-010-1011,10 Fir Ct,Dallas,TX,75201,USA,Hooli,Software Engineer,99000.00

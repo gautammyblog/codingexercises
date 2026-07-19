@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,gender,date_of_birth,phone_number,address_line,city,state,zip_code,country,company,job_title,salary
+CUST-000001,Ava,Johnson,ava.johnson@example.com,Female,1990-04-12,555-010-1001,12 Maple St,Springfield,IL,62701,USA,Acme Corp,Software Engineer,95000.00
+CUST-000002,Liam,Smith,liam.smith@example.com,Male,1985-11-02,555-010-1002,88 Oak Ave,Columbus,OH,43004,USA,Globex Inc,Data Analyst,78000.50
+CUST-000003,Olivia,Brown,olivia.brown@example.com,Female,1992-07-23,555-010-1003,4 Birch Rd,Austin,TX,73301,USA,Initech,Product Manager,110000.00
+CUST-000004,Noah,Davis,noah.davis@example.com,Male,1988-01-15,555-010-1004,900 Cedar Blvd,Seattle,WA,98101,USA,Umbrella Co,DevOps Engineer,102500.00
+CUST-000005,Emma,Wilson,emma.wilson@example.com,Female,1995-09-30,555-010-1005,15 Pine Ln,Denver,CO,80202,USA,Acme Corp,QA Engineer,84000.00
+CUST-000006,Oliver,Miller,oliver.miller@example.com,Male,1983-03-08,555-010-1006,77 Elm St,Boston,MA,02108,USA,Stark Industries,Engineering Manager,145000.00
+CUST-000007,Sophia,Moore,sophia.moore@example.com,Female,1998-12-19,555-010-1007,3 Walnut Dr,Miami,FL,33101,USA,Wayne Enterprises,Business Analyst,72000.00
+CUST-000008,Elijah,Taylor,elijah.taylor@example.com,Male,1991-06-05,555-010-1008,220 Chestnut Ave,Phoenix,AZ,85001,USA,Initech,Backend Developer,98000.00
+CUST-000009,Charlotte,Anderson,charlotte.anderson@example.com,Female,1987-02-27,555-010-1009,55 Aspen Ct,Portland,OR,97201,USA,Globex Inc,UX Designer,89000.00
+CUST-000010,William,Thomas,william.thomas@example.com,Male,1994-10-11,555-010-1010,66 Willow Way,Atlanta,GA,30301,USA,Acme Corp,Site Reliability Engineer,107000.00
